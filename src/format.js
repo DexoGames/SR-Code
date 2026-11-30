@@ -4,7 +4,7 @@ export const TYPES=[
 {id:'pebble',name:'Pebble',bits:2,probe:'Round pebbles carry an opening. Some groups of four merge into one larger stone.',risk:'Heavy ink spread can join neighbouring stones.'},
 {id:'coral',name:'Coral',bits:1,probe:'Four inward-growing ribs in each coral cup carry the data.',risk:'Ink loss can shorten the ribs.'},
 {id:'knot',name:'Knot',bits:1,probe:'Follow the ropes through a trefoil. Each crossing stores its position along the rope and which strand passes over.',risk:'The reader needs to distinguish the two shoulders of a crossing.'},
-{id:'fingerprint',name:'Fingerprint',bits:1,probe:'Flowing ridges carry short forks and occasional openings.',risk:'A smudged ridge can hide its ending.'},
+{id:'fingerprint',name:'Fingerprint',bits:1,probe:'Ridge endings, short islands and bridges carry the data.',risk:'A smudged ridge can hide its ending.'},
 {id:'constellation',name:'Constellation',bits:1,probe:'Star positions and links carry the data. Links meet at angles of at least 30°.',risk:'A missing star also makes its links harder to read.'}
 ];
 export const SIZES=[{name:'S',grid:24},{name:'M',grid:36},{name:'L',grid:52},{name:'XL',grid:72}];

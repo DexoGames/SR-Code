@@ -10,7 +10,7 @@ Special Response (SR) Code is a browser-local generator and pixel reader for six
 | Pebble | Openings in near-round pebbles, with four regular stones sometimes merging into one larger stone. |
 | Coral | Long and short ribs growing inward from a colony of coral cups. |
 | Knot | The timing and over–under order of crossings along ropes threaded through a trefoil. |
-| Fingerprint | Ridge forks and occasional openings. |
+| Fingerprint | Ridge endings, islands and short bridges. |
 | Constellation | Star positions and selectable links with a 30° minimum junction angle. |
 
 ## Capacity trade-off

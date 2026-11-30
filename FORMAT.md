@@ -12,10 +12,12 @@ Exports use a 1000-unit drawing plane and native widths of 968, 1400, 1976 and 2
 | 1 | Pebble | 2N² bits in opening positions and four-site mergers | Round stones with off-centre openings |
 | 2 | Coral | Four selectable rib lengths per cup | The scalloped openings of mature corallites |
 | 3 | Knot | N²/2 crossings in rope traversal order, each early or late and over or under | Three lobe windows and the central opening of the trefoil |
-| 4 | Fingerprint | N²/2 sections with four positions for a fork or opening | Four bifurcations that rejoin the outer ridge |
+| 4 | Fingerprint | N²/2 sections with four positions for a ridge ending, bridge or island | Four tapered windows enclosed by interior ridges |
 | 5 | Constellation | Two position bits for each of ceil(0.345N²) movable stars. Each remaining bit selects a distinct legal link. | Wishing star, five-point star, sunburst and ringed planet |
 
 Weave reserves naturally closed curves. Pebble packs regular stones first and dedicates four normal footprints to each possible merger. A merged stone carries its opening directly. An unmerged group repeats the opening on its four stones. Knot assigns addresses along closed cords and leaves smooth runs through the central overpasses. The final four styles derive their geometry variants from two protected stream bits at offset 64 × blockCount.
+
+Fingerprint follows an elongated loop towards the heel. Bridges cross along the local normal, and short islands follow the ridge tangent. Medium and larger prints group nearby symbols into the same codeword to limit the effect of a blot. The scanner also recognises earlier v6 prints with four windows on the outer ridge.
 
 Constellation orders star centres and link midpoints in concentric bands, each 1.6 times the nominal star spacing in width. Within a band it sorts by polar angle from the drawing centre. Both position bits of a star stay together, so a covered patch tends to affect fewer codewords. Four different guide silhouettes contain light windows for registration. The reader also tries the original v6 triangular guides and their original bit ordering.
 

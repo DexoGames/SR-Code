@@ -1,6 +1,6 @@
 {
   "format": "RS Code v6 experimental",
-  "createdAt": "2026-11-18T10:58:40.143Z",
+  "createdAt": "2026-11-27T21:40:27.134Z",
   "method": {
     "size": "M",
     "logicalPositions": [
@@ -113,7 +113,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 16.061666000000002,
+          "ms": 22.354333999999994,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -123,7 +123,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 5.357333000000011,
+          "ms": 37.342083,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -133,7 +133,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2.2592920000000163,
+          "ms": 2.7485419999999863,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -143,7 +143,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 3.2512920000000065,
+          "ms": 8.225459,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -153,7 +153,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2.664749999999998,
+          "ms": 6.4712089999999876,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -163,7 +163,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.274749999999983,
+          "ms": 9.615624999999966,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -173,7 +173,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.827625000000012,
+          "ms": 10.393917000000044,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -183,7 +183,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 65.54500000000002,
+          "ms": 357.82416699999993,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -193,7 +193,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2777.1510839999996,
+          "ms": 1460.586125,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -203,7 +203,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 9.593041999999969,
+          "ms": 43.77387499999986,
           "markers": 4,
           "corrected": 21,
           "erasures": 24
@@ -213,7 +213,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 9.135667000000012,
+          "ms": 19.52312499999971,
           "markers": 4,
           "corrected": 44,
           "erasures": 48
@@ -223,7 +223,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.872124999999869,
+          "ms": 14.656542000000172,
           "markers": 4,
           "corrected": 56,
           "erasures": 60
@@ -233,7 +233,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 13.26062499999989,
+          "ms": 18.750375000000076,
           "markers": 3,
           "corrected": 11,
           "erasures": 13
@@ -243,7 +243,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2561.7555420000003,
+          "ms": 1764.6099169999998,
           "markers": 4,
           "corrected": 49,
           "erasures": 56
@@ -253,7 +253,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.568000000000211,
+          "ms": 9.499708999999712,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -263,7 +263,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.50866699999915,
+          "ms": 9.080541000000267,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -273,7 +273,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 5951.351542,
+          "ms": 2985.147167,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -283,7 +283,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.210791999999856,
+          "ms": 14.387458000000152,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -293,7 +293,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2.279291999999259,
+          "ms": 2.6838749999997162,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -303,7 +303,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 1.7994159999998374,
+          "ms": 1.981792000000496,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -313,7 +313,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2.846083999998882,
+          "ms": 3.0372910000005504,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -323,7 +323,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2.3308340000003227,
+          "ms": 2.5607499999996435,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -333,7 +333,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.67358299999978,
+          "ms": 8.862499999999272,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -343,7 +343,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.434416000000056,
+          "ms": 9.256875000000036,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -353,7 +353,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 115.67695800000001,
+          "ms": 183.02191700000003,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -363,7 +363,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2599.7767079999994,
+          "ms": 1315.2650840000006,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -373,7 +373,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 25.621541999998954,
+          "ms": 11.704625000000306,
           "markers": 4,
           "corrected": 22,
           "erasures": 24
@@ -383,7 +383,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 9.587750000000597,
+          "ms": 9.999957999998514,
           "markers": 4,
           "corrected": 45,
           "erasures": 48
@@ -393,7 +393,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 9.314666999998735,
+          "ms": 10.45008400000006,
           "markers": 4,
           "corrected": 55,
           "erasures": 60
@@ -403,7 +403,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 10.828832999999577,
+          "ms": 12.46245899999849,
           "markers": 3,
           "corrected": 11,
           "erasures": 13
@@ -413,7 +413,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2351.315791000001,
+          "ms": 1372.7364159999997,
           "markers": 4,
           "corrected": 48,
           "erasures": 56
@@ -423,7 +423,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 9.025165999999444,
+          "ms": 42.718041999998604,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -433,7 +433,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.793125000000146,
+          "ms": 9.579584000000978,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -443,7 +443,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 5304.066708999999,
+          "ms": 2619.314709,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -453,7 +453,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 10.22429099999863,
+          "ms": 31.129291999999623,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -463,7 +463,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2.393207999997685,
+          "ms": 2.5457920000008016,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -473,7 +473,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 1.7350829999995767,
+          "ms": 1.9627920000002632,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -483,7 +483,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2.7733750000006694,
+          "ms": 3.0349999999998545,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -493,7 +493,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2.176374999999098,
+          "ms": 2.35491699999875,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -503,7 +503,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.536125000002357,
+          "ms": 8.673667000000933,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -513,7 +513,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 10.970250000002125,
+          "ms": 8.765332999999373,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -523,7 +523,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 87.98933400000169,
+          "ms": 150.164084,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -533,7 +533,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 3202.7993339999994,
+          "ms": 1174.7549170000002,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -543,7 +543,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.565417000001617,
+          "ms": 8.607208000001265,
           "markers": 4,
           "corrected": 22,
           "erasures": 24
@@ -553,7 +553,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 9.383499999999913,
+          "ms": 9.137042000000292,
           "markers": 4,
           "corrected": 46,
           "erasures": 48
@@ -563,7 +563,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 9.223875000003318,
+          "ms": 8.676708000000872,
           "markers": 4,
           "corrected": 56,
           "erasures": 60
@@ -573,7 +573,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.839374999999563,
+          "ms": 8.93237500000032,
           "markers": 3,
           "corrected": 11,
           "erasures": 13
@@ -583,7 +583,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2534.3597499999996,
+          "ms": 1280.0689579999998,
           "markers": 4,
           "corrected": 50,
           "erasures": 56
@@ -593,7 +593,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.75762499999837,
+          "ms": 13.00183300000026,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -603,7 +603,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.752707999999984,
+          "ms": 9.421041999998124,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -613,7 +613,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 5678.520874999998,
+          "ms": 2713.3485,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -628,7 +628,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 10.440333999998984,
+          "ms": 11.689875000000029,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -638,7 +638,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2.3052090000055614,
+          "ms": 2.4354160000002594,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -648,7 +648,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 1.8578330000018468,
+          "ms": 2.8117920000004233,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -658,7 +658,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2.8664999999964493,
+          "ms": 3.3268329999991693,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -668,7 +668,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2.1947500000023865,
+          "ms": 2.601375000002008,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -678,7 +678,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.735874999998487,
+          "ms": 8.680207999997947,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -688,7 +688,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.651583999999275,
+          "ms": 8.852499999997235,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -698,7 +698,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 146.35450000000128,
+          "ms": 322.35454200000095,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -708,7 +708,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 6944.053457999995,
+          "ms": 3536.7991250000014,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -718,7 +718,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.26604099999531,
+          "ms": 14.508458999996947,
           "markers": 4,
           "corrected": 44,
           "erasures": 50
@@ -728,7 +728,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 9.784875000004831,
+          "ms": 10.630874999998923,
           "markers": 4,
           "corrected": 90,
           "erasures": 98
@@ -745,7 +745,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 35.520166000002064,
+          "ms": 37.19949999999881,
           "markers": 4,
           "corrected": 23,
           "erasures": 25
@@ -755,7 +755,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2355.0599169999987,
+          "ms": 1287.685625000002,
           "markers": 3,
           "corrected": 81,
           "erasures": 85
@@ -765,7 +765,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.581165999996301,
+          "ms": 15.046000000002095,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -775,7 +775,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.276499999999942,
+          "ms": 8.98174999999901,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -785,7 +785,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 7028.757082999997,
+          "ms": 3589.954749999997,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -795,7 +795,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 21.938709000001836,
+          "ms": 8.793417000000773,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -805,7 +805,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2.2379170000058366,
+          "ms": 2.3698329999970156,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -815,7 +815,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 1.676792000005662,
+          "ms": 1.7395830000023125,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -825,7 +825,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2.5610410000008414,
+          "ms": 2.9273749999993015,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -835,7 +835,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2.2070420000018203,
+          "ms": 2.1663750000006985,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -845,7 +845,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.784166999997979,
+          "ms": 8.268541000004916,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -855,7 +855,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.477624999999534,
+          "ms": 8.12091700000019,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -865,7 +865,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 168.70470799999748,
+          "ms": 310.53566699999647,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -875,7 +875,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 7194.124790999995,
+          "ms": 3274.3055840000015,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -885,7 +885,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.13958299999649,
+          "ms": 8.730625000003783,
           "markers": 4,
           "corrected": 46,
           "erasures": 50
@@ -895,7 +895,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.384000000005472,
+          "ms": 9.049249999996391,
           "markers": 4,
           "corrected": 92,
           "erasures": 98
@@ -912,7 +912,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 32.71854099999473,
+          "ms": 11.248333999996248,
           "markers": 4,
           "corrected": 23,
           "erasures": 25
@@ -922,7 +922,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 1763.2696670000005,
+          "ms": 587.432458000003,
           "markers": 3,
           "corrected": 82,
           "erasures": 85
@@ -932,7 +932,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.546916999999667,
+          "ms": 11.08783399999811,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -942,7 +942,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.365582999991602,
+          "ms": 8.426542000001064,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -952,7 +952,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 7377.016332999992,
+          "ms": 3694.222499999996,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -962,7 +962,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 21.878874999994878,
+          "ms": 9.147084000003815,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -972,7 +972,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2.2242499999993015,
+          "ms": 2.4199999999982538,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -982,7 +982,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 1.6686659999977564,
+          "ms": 1.9741659999999683,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -992,7 +992,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2.707250000006752,
+          "ms": 2.7719169999982114,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -1002,7 +1002,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2.20458299999882,
+          "ms": 2.257041000004392,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -1012,7 +1012,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.364792000007583,
+          "ms": 8.444499999997788,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -1022,7 +1022,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.45175000000745,
+          "ms": 8.564833000004,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -1032,7 +1032,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 226.78908400000364,
+          "ms": 347.0562910000008,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -1042,7 +1042,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 6633.846833000003,
+          "ms": 3190.1698340000003,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -1052,7 +1052,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.422541000007186,
+          "ms": 8.633583999995608,
           "markers": 4,
           "corrected": 46,
           "erasures": 50
@@ -1062,7 +1062,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 10.380375000007916,
+          "ms": 9.526792000004207,
           "markers": 4,
           "corrected": 93,
           "erasures": 98
@@ -1079,7 +1079,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 40.66829200000211,
+          "ms": 10.988417000000481,
           "markers": 4,
           "corrected": 23,
           "erasures": 25
@@ -1089,7 +1089,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2460.1575840000005,
+          "ms": 844.961457999998,
           "markers": 3,
           "corrected": 79,
           "erasures": 84
@@ -1099,7 +1099,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.34766600000148,
+          "ms": 8.279666999995243,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -1109,7 +1109,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 9.169542000003275,
+          "ms": 8.359666000003926,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -1119,7 +1119,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 6999.936916999999,
+          "ms": 3731.599792000001,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -1134,7 +1134,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 86.76608299999498,
+          "ms": 82.58250000000407,
           "markers": 4,
           "corrected": 0,
           "erasures": 3
@@ -1144,7 +1144,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 7.446916999993846,
+          "ms": 9.525541999995767,
           "markers": 4,
           "corrected": 0,
           "erasures": 3
@@ -1154,7 +1154,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 6.126250000001164,
+          "ms": 6.143834000002244,
           "markers": 4,
           "corrected": 0,
           "erasures": 2
@@ -1164,7 +1164,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 7.498041999991983,
+          "ms": 6.8515840000036405,
           "markers": 4,
           "corrected": 0,
           "erasures": 3
@@ -1174,7 +1174,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 6.2928329999995185,
+          "ms": 6.574291999997513,
           "markers": 4,
           "corrected": 0,
           "erasures": 2
@@ -1184,7 +1184,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 13.084958999999799,
+          "ms": 12.748124999998254,
           "markers": 4,
           "corrected": 0,
           "erasures": 3
@@ -1194,7 +1194,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 12.089458000002196,
+          "ms": 13.28962500000489,
           "markers": 4,
           "corrected": 0,
           "erasures": 3
@@ -1204,7 +1204,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 523.3274579999998,
+          "ms": 430.0015829999975,
           "markers": 4,
           "corrected": 0,
           "erasures": 3
@@ -1214,7 +1214,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2960.7075420000037,
+          "ms": 1283.1728340000045,
           "markers": 4,
           "corrected": 0,
           "erasures": 3
@@ -1224,7 +1224,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 26.764374999998836,
+          "ms": 11.996250000003783,
           "markers": 4,
           "corrected": 19,
           "erasures": 25
@@ -1248,7 +1248,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 98.61570799999754,
+          "ms": 93.81016599999566,
           "markers": 4,
           "corrected": 2,
           "erasures": 6
@@ -1258,7 +1258,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 1286.0316250000033,
+          "ms": 748.6626669999969,
           "markers": 4,
           "corrected": 9,
           "erasures": 18
@@ -1268,7 +1268,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 15.641915999993216,
+          "ms": 14.307167000006302,
           "markers": 4,
           "corrected": 0,
           "erasures": 3
@@ -1278,7 +1278,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 12.978333000006387,
+          "ms": 12.477290999988327,
           "markers": 4,
           "corrected": 0,
           "erasures": 3
@@ -1288,7 +1288,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 4296.501416999992,
+          "ms": 1840.3251670000027,
           "markers": 4,
           "corrected": 0,
           "erasures": 3
@@ -1298,7 +1298,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 14.711708999995608,
+          "ms": 12.028917000003275,
           "markers": 4,
           "corrected": 0,
           "erasures": 2
@@ -1308,7 +1308,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 4.273749999993015,
+          "ms": 4.4685000000026776,
           "markers": 4,
           "corrected": 0,
           "erasures": 2
@@ -1318,7 +1318,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 3.7520000000076834,
+          "ms": 3.904167000000598,
           "markers": 4,
           "corrected": 0,
           "erasures": 2
@@ -1328,7 +1328,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 4.882083999982569,
+          "ms": 5.1972919999971054,
           "markers": 4,
           "corrected": 0,
           "erasures": 2
@@ -1338,7 +1338,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 4.3363749999844,
+          "ms": 5.157832999990205,
           "markers": 4,
           "corrected": 0,
           "erasures": 2
@@ -1348,7 +1348,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 10.625708000006853,
+          "ms": 10.81295800000953,
           "markers": 4,
           "corrected": 0,
           "erasures": 2
@@ -1358,7 +1358,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.113542000006419,
+          "ms": 10.906791000001249,
           "markers": 4,
           "corrected": 0,
           "erasures": 2
@@ -1368,7 +1368,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 1481.1730420000094,
+          "ms": 881.4847089999967,
           "markers": 4,
           "corrected": 0,
           "erasures": 2
@@ -1378,7 +1378,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 1496.0266249999986,
+          "ms": 842.5952499999985,
           "markers": 4,
           "corrected": 0,
           "erasures": 2
@@ -1388,7 +1388,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 10.469167000002926,
+          "ms": 10.139083000001847,
           "markers": 4,
           "corrected": 18,
           "erasures": 24
@@ -1412,7 +1412,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 73.85599999999977,
+          "ms": 62.534333999996306,
           "markers": 4,
           "corrected": 1,
           "erasures": 4
@@ -1422,7 +1422,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 4017.5986250000133,
+          "ms": 1762.2619169999962,
           "markers": 4,
           "corrected": 12,
           "erasures": 19
@@ -1432,7 +1432,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.980666999996174,
+          "ms": 11.972584000002826,
           "markers": 4,
           "corrected": 0,
           "erasures": 2
@@ -1442,7 +1442,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.183707999996841,
+          "ms": 11.552125000001979,
           "markers": 4,
           "corrected": 0,
           "erasures": 2
@@ -1452,7 +1452,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 3774.6478329999954,
+          "ms": 1454.9975410000043,
           "markers": 4,
           "corrected": 0,
           "erasures": 2
@@ -1462,7 +1462,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.84474999998929,
+          "ms": 14.555374999996275,
           "markers": 4,
           "corrected": 1,
           "erasures": 2
@@ -1472,7 +1472,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 5.052790999994613,
+          "ms": 5.29725000000326,
           "markers": 4,
           "corrected": 2,
           "erasures": 2
@@ -1482,7 +1482,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 4.360583000001498,
+          "ms": 4.708916000003228,
           "markers": 4,
           "corrected": 2,
           "erasures": 1
@@ -1492,7 +1492,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 5.34566600000835,
+          "ms": 6.533916000000318,
           "markers": 4,
           "corrected": 2,
           "erasures": 1
@@ -1502,7 +1502,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 5.002582999994047,
+          "ms": 5.819332999992184,
           "markers": 4,
           "corrected": 2,
           "erasures": 1
@@ -1512,7 +1512,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.79049999997369,
+          "ms": 13.746750000005704,
           "markers": 4,
           "corrected": 1,
           "erasures": 2
@@ -1522,7 +1522,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 12.190915999992285,
+          "ms": 11.751208000001498,
           "markers": 4,
           "corrected": 2,
           "erasures": 2
@@ -1532,7 +1532,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 400.5535000000091,
+          "ms": 435.5568340000027,
           "markers": 4,
           "corrected": 1,
           "erasures": 2
@@ -1542,7 +1542,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2432.7620420000167,
+          "ms": 967.5453750000015,
           "markers": 4,
           "corrected": 2,
           "erasures": 2
@@ -1552,7 +1552,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.640791999991052,
+          "ms": 11.133457999996608,
           "markers": 4,
           "corrected": 19,
           "erasures": 23
@@ -1576,7 +1576,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 89.22104200001922,
+          "ms": 79.06883299999754,
           "markers": 4,
           "corrected": 2,
           "erasures": 4
@@ -1586,7 +1586,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2857.0086249999877,
+          "ms": 1090.0202089999948,
           "markers": 4,
           "corrected": 9,
           "erasures": 17
@@ -1596,7 +1596,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 12.996166999975685,
+          "ms": 13.557791999992332,
           "markers": 4,
           "corrected": 2,
           "erasures": 2
@@ -1606,7 +1606,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 12.409209000004921,
+          "ms": 14.189707999990787,
           "markers": 4,
           "corrected": 1,
           "erasures": 2
@@ -1616,7 +1616,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 3460.0311250000086,
+          "ms": 1240.0171249999985,
           "markers": 4,
           "corrected": 1,
           "erasures": 2
@@ -1631,7 +1631,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.260375000012573,
+          "ms": 22.29962499999965,
           "markers": 4,
           "corrected": 3,
           "erasures": 8
@@ -1641,7 +1641,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.204583000013372,
+          "ms": 10.987459000010858,
           "markers": 4,
           "corrected": 2,
           "erasures": 7
@@ -1651,7 +1651,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 9.400125000014668,
+          "ms": 9.497374999991735,
           "markers": 4,
           "corrected": 2,
           "erasures": 7
@@ -1661,7 +1661,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 10.336375000013504,
+          "ms": 10.685333000001265,
           "markers": 4,
           "corrected": 1,
           "erasures": 7
@@ -1671,7 +1671,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 9.71633299998939,
+          "ms": 9.808583999998518,
           "markers": 4,
           "corrected": 1,
           "erasures": 9
@@ -1681,7 +1681,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 16.658832999994047,
+          "ms": 15.778999999994994,
           "markers": 4,
           "corrected": 2,
           "erasures": 8
@@ -1691,7 +1691,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 16.27950000000419,
+          "ms": 15.37987499999872,
           "markers": 4,
           "corrected": 1,
           "erasures": 7
@@ -1701,7 +1701,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 1214.0401249999995,
+          "ms": 803.9890840000007,
           "markers": 4,
           "corrected": 2,
           "erasures": 8
@@ -1711,7 +1711,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 3123.4296249999898,
+          "ms": 1715.611042000004,
           "markers": 4,
           "corrected": 2,
           "erasures": 7
@@ -1742,7 +1742,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 19.86054199998034,
+          "ms": 25.584374999976717,
           "markers": 4,
           "corrected": 6,
           "erasures": 12
@@ -1752,7 +1752,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 1992.71729099995,
+          "ms": 826.9575839999889,
           "markers": 4,
           "corrected": 12,
           "erasures": 17
@@ -1762,7 +1762,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 16.962292000011075,
+          "ms": 18.541041999997105,
           "markers": 4,
           "corrected": 3,
           "erasures": 8
@@ -1772,7 +1772,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 15.613542000006419,
+          "ms": 16.989000000001397,
           "markers": 4,
           "corrected": 3,
           "erasures": 8
@@ -1782,7 +1782,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 9279.022958000016,
+          "ms": 3170.6556670000136,
           "markers": 4,
           "corrected": 3,
           "erasures": 8
@@ -1792,7 +1792,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 13.461833000008482,
+          "ms": 15.077541000006022,
           "markers": 4,
           "corrected": 2,
           "erasures": 5
@@ -1802,7 +1802,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 7.503458000021055,
+          "ms": 7.428749999991851,
           "markers": 4,
           "corrected": 1,
           "erasures": 5
@@ -1812,7 +1812,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 6.439084000012372,
+          "ms": 6.63095799999428,
           "markers": 4,
           "corrected": 0,
           "erasures": 5
@@ -1822,7 +1822,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 7.32850000000326,
+          "ms": 7.6056249999965075,
           "markers": 4,
           "corrected": 1,
           "erasures": 5
@@ -1832,7 +1832,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 6.821332999970764,
+          "ms": 7.492499999993015,
           "markers": 4,
           "corrected": 1,
           "erasures": 5
@@ -1842,7 +1842,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 13.569957999978215,
+          "ms": 13.668166999996174,
           "markers": 4,
           "corrected": 1,
           "erasures": 5
@@ -1852,7 +1852,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 13.410458999976981,
+          "ms": 12.703000000008615,
           "markers": 4,
           "corrected": 1,
           "erasures": 5
@@ -1862,7 +1862,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 1128.653708000027,
+          "ms": 863.0313339999993,
           "markers": 4,
           "corrected": 2,
           "erasures": 5
@@ -1872,7 +1872,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 810.2247079999652,
+          "ms": 642.4947080000129,
           "markers": 4,
           "corrected": 2,
           "erasures": 5
@@ -1882,7 +1882,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 13.5787920000148,
+          "ms": 13.490041999990353,
           "markers": 3,
           "corrected": 31,
           "erasures": 37
@@ -1906,7 +1906,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 17.113667000026908,
+          "ms": 20.362790999992285,
           "markers": 4,
           "corrected": 7,
           "erasures": 10
@@ -1916,7 +1916,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2010.6832919999724,
+          "ms": 1017.6698749999923,
           "markers": 4,
           "corrected": 9,
           "erasures": 16
@@ -1926,7 +1926,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 13.777958999969997,
+          "ms": 14.930958999990253,
           "markers": 4,
           "corrected": 4,
           "erasures": 5
@@ -1936,7 +1936,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 12.797000000020489,
+          "ms": 14.790875000006054,
           "markers": 4,
           "corrected": 1,
           "erasures": 5
@@ -1946,7 +1946,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8846.61058400001,
+          "ms": 4148.139125000016,
           "markers": 4,
           "corrected": 2,
           "erasures": 5
@@ -1956,7 +1956,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 15.543582999962382,
+          "ms": 18.19129200000316,
           "markers": 4,
           "corrected": 0,
           "erasures": 3
@@ -1966,7 +1966,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.444874999986496,
+          "ms": 9.805458000017097,
           "markers": 4,
           "corrected": 1,
           "erasures": 3
@@ -1976,7 +1976,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 7.782915999996476,
+          "ms": 8.8125,
           "markers": 4,
           "corrected": 1,
           "erasures": 3
@@ -1986,7 +1986,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.475082999968436,
+          "ms": 9.297541999985697,
           "markers": 4,
           "corrected": 1,
           "erasures": 3
@@ -1996,7 +1996,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.045959000010043,
+          "ms": 8.589624999993248,
           "markers": 4,
           "corrected": 1,
           "erasures": 4
@@ -2006,7 +2006,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 14.956415999971796,
+          "ms": 15.011708000005456,
           "markers": 4,
           "corrected": 1,
           "erasures": 3
@@ -2016,7 +2016,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 15.318666999984998,
+          "ms": 15.745583999989321,
           "markers": 4,
           "corrected": 1,
           "erasures": 3
@@ -2026,7 +2026,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2042.7547500000219,
+          "ms": 1374.3106670000125,
           "markers": 4,
           "corrected": 0,
           "erasures": 3
@@ -2036,7 +2036,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 1762.0521250000456,
+          "ms": 1096.365208000003,
           "markers": 4,
           "corrected": 0,
           "erasures": 4
@@ -2046,7 +2046,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 14.872291999985464,
+          "ms": 15.08537499999511,
           "markers": 3,
           "corrected": 32,
           "erasures": 38
@@ -2070,7 +2070,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.097291000012774,
+          "ms": 23.346957999980077,
           "markers": 4,
           "corrected": 3,
           "erasures": 7
@@ -2080,7 +2080,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2762.226040999987,
+          "ms": 1369.7774170000048,
           "markers": 4,
           "corrected": 10,
           "erasures": 13
@@ -2090,7 +2090,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 15.647750000003725,
+          "ms": 16.96925000002375,
           "markers": 4,
           "corrected": 0,
           "erasures": 3
@@ -2100,7 +2100,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 14.538166999991518,
+          "ms": 14.548290999984602,
           "markers": 4,
           "corrected": 1,
           "erasures": 3
@@ -2110,7 +2110,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 7518.848500000022,
+          "ms": 3045.237334000005,
           "markers": 4,
           "corrected": 0,
           "erasures": 3
@@ -2125,443 +2125,443 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 14.0434580000001,
+          "ms": 29.114541000000003,
           "markers": 4,
-          "corrected": 0,
-          "erasures": 0
+          "corrected": 1,
+          "erasures": 5
         },
         {
           "scenario": "resize480",
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 7.891291000007186,
+          "ms": 12.273167,
           "markers": 4,
-          "corrected": 0,
-          "erasures": 0
+          "corrected": 1,
+          "erasures": 5
         },
         {
           "scenario": "resize320",
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 6.890083999955095,
+          "ms": 10.173334000000011,
           "markers": 4,
-          "corrected": 0,
-          "erasures": 0
+          "corrected": 1,
+          "erasures": 6
         },
         {
           "scenario": "print600",
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 8.133042000001296,
+          "ms": 9.20270899999997,
           "markers": 4,
-          "corrected": 0,
-          "erasures": 0
+          "corrected": 1,
+          "erasures": 5
         },
         {
           "scenario": "print480",
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 7.4134590000030585,
-          "markers": 4,
-          "corrected": 0,
-          "erasures": 0
-        },
-        {
-          "scenario": "blur06",
-          "sample": 0,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 14.889291999978013,
-          "markers": 4,
-          "corrected": 0,
-          "erasures": 0
-        },
-        {
-          "scenario": "blur12",
-          "sample": 0,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 14.600959000003058,
-          "markers": 4,
-          "corrected": 0,
-          "erasures": 0
-        },
-        {
-          "scenario": "rotate37",
-          "sample": 0,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 389.66720799996983,
-          "markers": 4,
-          "corrected": 0,
-          "erasures": 0
-        },
-        {
-          "scenario": "perspective",
-          "sample": 0,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 1623.1321250000037,
-          "markers": 4,
-          "corrected": 0,
-          "erasures": 0
-        },
-        {
-          "scenario": "occlusion10",
-          "sample": 0,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 13.845958999998402,
-          "markers": 4,
-          "corrected": 19,
-          "erasures": 21
-        },
-        {
-          "scenario": "occlusion20",
-          "sample": 0,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 14.958875000011176,
-          "markers": 4,
-          "corrected": 36,
-          "erasures": 39
-        },
-        {
-          "scenario": "occlusion30",
-          "sample": 0,
-          "pass": false,
-          "wrongDecode": false,
-          "error": "Pattern located. Move closer or bring the print into focus."
-        },
-        {
-          "scenario": "corner",
-          "sample": 0,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 17.232416999991983,
-          "markers": 4,
-          "corrected": 2,
-          "erasures": 2
-        },
-        {
-          "scenario": "crop",
-          "sample": 0,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 2971.622374999977,
-          "markers": 4,
-          "corrected": 6,
-          "erasures": 7
-        },
-        {
-          "scenario": "jpeg",
-          "sample": 0,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 13.627124999999069,
-          "markers": 4,
-          "corrected": 0,
-          "erasures": 0
-        },
-        {
-          "scenario": "shadow",
-          "sample": 0,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 13.030708000005689,
-          "markers": 4,
-          "corrected": 0,
-          "erasures": 0
-        },
-        {
-          "scenario": "invert",
-          "sample": 0,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 7258.207666000002,
-          "markers": 4,
-          "corrected": 0,
-          "erasures": 0
-        },
-        {
-          "scenario": "clean",
-          "sample": 1,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 12.65587499999674,
-          "markers": 4,
-          "corrected": 0,
-          "erasures": 0
-        },
-        {
-          "scenario": "resize480",
-          "sample": 1,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 6.985166000027675,
-          "markers": 4,
-          "corrected": 0,
-          "erasures": 0
-        },
-        {
-          "scenario": "resize320",
-          "sample": 1,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 6.547000000020489,
-          "markers": 4,
-          "corrected": 0,
-          "erasures": 0
-        },
-        {
-          "scenario": "print600",
-          "sample": 1,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 6.167709000001196,
-          "markers": 4,
-          "corrected": 0,
-          "erasures": 0
-        },
-        {
-          "scenario": "print480",
-          "sample": 1,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 5.305166999984067,
-          "markers": 4,
-          "corrected": 0,
-          "erasures": 0
-        },
-        {
-          "scenario": "blur06",
-          "sample": 1,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 11.845833000028506,
-          "markers": 4,
-          "corrected": 0,
-          "erasures": 0
-        },
-        {
-          "scenario": "blur12",
-          "sample": 1,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 12.129667000030167,
-          "markers": 4,
-          "corrected": 0,
-          "erasures": 0
-        },
-        {
-          "scenario": "rotate37",
-          "sample": 1,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 397.2657500000205,
-          "markers": 4,
-          "corrected": 0,
-          "erasures": 0
-        },
-        {
-          "scenario": "perspective",
-          "sample": 1,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 1166.440917,
-          "markers": 4,
-          "corrected": 0,
-          "erasures": 0
-        },
-        {
-          "scenario": "occlusion10",
-          "sample": 1,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 11.892332999967039,
-          "markers": 4,
-          "corrected": 21,
-          "erasures": 22
-        },
-        {
-          "scenario": "occlusion20",
-          "sample": 1,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 15.0787920000148,
-          "markers": 4,
-          "corrected": 37,
-          "erasures": 39
-        },
-        {
-          "scenario": "occlusion30",
-          "sample": 1,
-          "pass": false,
-          "wrongDecode": false,
-          "error": "Pattern located. Move closer or bring the print into focus."
-        },
-        {
-          "scenario": "corner",
-          "sample": 1,
-          "pass": true,
-          "wrongDecode": false,
-          "ms": 12.377290999982506,
+          "ms": 8.564041999999972,
           "markers": 4,
           "corrected": 1,
           "erasures": 2
         },
         {
+          "scenario": "blur06",
+          "sample": 0,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 14.806624999999997,
+          "markers": 4,
+          "corrected": 1,
+          "erasures": 5
+        },
+        {
+          "scenario": "blur12",
+          "sample": 0,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 20.369457999999952,
+          "markers": 4,
+          "corrected": 1,
+          "erasures": 5
+        },
+        {
+          "scenario": "rotate37",
+          "sample": 0,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 522.186625,
+          "markers": 4,
+          "corrected": 0,
+          "erasures": 5
+        },
+        {
+          "scenario": "perspective",
+          "sample": 0,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 673.2044579999999,
+          "markers": 4,
+          "corrected": 1,
+          "erasures": 5
+        },
+        {
+          "scenario": "occlusion10",
+          "sample": 0,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 29.57137499999999,
+          "markers": 4,
+          "corrected": 15,
+          "erasures": 23
+        },
+        {
+          "scenario": "occlusion20",
+          "sample": 0,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 15.926582999999937,
+          "markers": 4,
+          "corrected": 31,
+          "erasures": 40
+        },
+        {
+          "scenario": "occlusion30",
+          "sample": 0,
+          "pass": false,
+          "wrongDecode": false,
+          "error": "Pattern located. Move closer or bring the print into focus."
+        },
+        {
+          "scenario": "corner",
+          "sample": 0,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 37.112333000000035,
+          "markers": 4,
+          "corrected": 8,
+          "erasures": 10
+        },
+        {
+          "scenario": "crop",
+          "sample": 0,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 1177.0054579999996,
+          "markers": 4,
+          "corrected": 20,
+          "erasures": 23
+        },
+        {
+          "scenario": "jpeg",
+          "sample": 0,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 14.925124999999753,
+          "markers": 4,
+          "corrected": 1,
+          "erasures": 5
+        },
+        {
+          "scenario": "shadow",
+          "sample": 0,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 14.140459000000192,
+          "markers": 4,
+          "corrected": 1,
+          "erasures": 5
+        },
+        {
+          "scenario": "invert",
+          "sample": 0,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 2151.6982499999995,
+          "markers": 4,
+          "corrected": 1,
+          "erasures": 5
+        },
+        {
+          "scenario": "clean",
+          "sample": 1,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 10.635458000000654,
+          "markers": 4,
+          "corrected": 1,
+          "erasures": 4
+        },
+        {
+          "scenario": "resize480",
+          "sample": 1,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 4.078165999999328,
+          "markers": 4,
+          "corrected": 1,
+          "erasures": 5
+        },
+        {
+          "scenario": "resize320",
+          "sample": 1,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 3.5833329999986745,
+          "markers": 4,
+          "corrected": 1,
+          "erasures": 5
+        },
+        {
+          "scenario": "print600",
+          "sample": 1,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 4.570584000000963,
+          "markers": 4,
+          "corrected": 1,
+          "erasures": 4
+        },
+        {
+          "scenario": "print480",
+          "sample": 1,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 4.22925000000032,
+          "markers": 4,
+          "corrected": 1,
+          "erasures": 2
+        },
+        {
+          "scenario": "blur06",
+          "sample": 1,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 10.414667000000918,
+          "markers": 4,
+          "corrected": 1,
+          "erasures": 4
+        },
+        {
+          "scenario": "blur12",
+          "sample": 1,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 10.505291999999827,
+          "markers": 4,
+          "corrected": 1,
+          "erasures": 4
+        },
+        {
+          "scenario": "rotate37",
+          "sample": 1,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 990.547208,
+          "markers": 4,
+          "corrected": 1,
+          "erasures": 4
+        },
+        {
+          "scenario": "perspective",
+          "sample": 1,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 509.3432499999999,
+          "markers": 4,
+          "corrected": 1,
+          "erasures": 5
+        },
+        {
+          "scenario": "occlusion10",
+          "sample": 1,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 24.56170799999927,
+          "markers": 4,
+          "corrected": 14,
+          "erasures": 20
+        },
+        {
+          "scenario": "occlusion20",
+          "sample": 1,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 10.763084000000163,
+          "markers": 4,
+          "corrected": 31,
+          "erasures": 40
+        },
+        {
+          "scenario": "occlusion30",
+          "sample": 1,
+          "pass": false,
+          "wrongDecode": false,
+          "error": "Pattern located. Move closer or bring the print into focus."
+        },
+        {
+          "scenario": "corner",
+          "sample": 1,
+          "pass": true,
+          "wrongDecode": false,
+          "ms": 27.93116700000064,
+          "markers": 4,
+          "corrected": 6,
+          "erasures": 8
+        },
+        {
           "scenario": "crop",
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 4378.720124999993,
+          "ms": 1133.7222920000004,
           "markers": 4,
-          "corrected": 7,
-          "erasures": 7
+          "corrected": 16,
+          "erasures": 20
         },
         {
           "scenario": "jpeg",
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 13.784416000009514,
+          "ms": 10.79991599999994,
           "markers": 4,
-          "corrected": 0,
-          "erasures": 0
+          "corrected": 1,
+          "erasures": 6
         },
         {
           "scenario": "shadow",
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.45679199998267,
+          "ms": 10.20562499999869,
           "markers": 4,
-          "corrected": 0,
-          "erasures": 0
+          "corrected": 1,
+          "erasures": 6
         },
         {
           "scenario": "invert",
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 7218.369540999993,
+          "ms": 3790.022041,
           "markers": 4,
-          "corrected": 0,
-          "erasures": 0
+          "corrected": 1,
+          "erasures": 4
         },
         {
           "scenario": "clean",
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 13.053582999971695,
+          "ms": 13.444832999997743,
           "markers": 4,
           "corrected": 0,
-          "erasures": 0
+          "erasures": 4
         },
         {
           "scenario": "resize480",
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 6.923458000004757,
+          "ms": 6.029083000001265,
           "markers": 4,
           "corrected": 0,
-          "erasures": 0
+          "erasures": 4
         },
         {
           "scenario": "resize320",
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 6.427750000031665,
+          "ms": 5.573582999997598,
           "markers": 4,
           "corrected": 0,
-          "erasures": 0
+          "erasures": 3
         },
         {
           "scenario": "print600",
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 7.542458999960218,
+          "ms": 6.8735409999972035,
           "markers": 4,
           "corrected": 0,
-          "erasures": 0
+          "erasures": 4
         },
         {
           "scenario": "print480",
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 6.259707999997772,
+          "ms": 5.918499999999767,
           "markers": 4,
           "corrected": 0,
-          "erasures": 0
+          "erasures": 1
         },
         {
           "scenario": "blur06",
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 13.645542000012938,
+          "ms": 11.966624999997293,
           "markers": 4,
           "corrected": 0,
-          "erasures": 0
+          "erasures": 4
         },
         {
           "scenario": "blur12",
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 13.864875000028405,
+          "ms": 12.62879100000282,
           "markers": 4,
           "corrected": 0,
-          "erasures": 0
+          "erasures": 4
         },
         {
           "scenario": "rotate37",
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 841.3522499999963,
+          "ms": 988.4050839999982,
           "markers": 4,
           "corrected": 0,
-          "erasures": 0
+          "erasures": 4
         },
         {
           "scenario": "perspective",
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 929.1779169999645,
+          "ms": 498.58779199999844,
           "markers": 4,
           "corrected": 0,
-          "erasures": 0
+          "erasures": 4
         },
         {
           "scenario": "occlusion10",
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 12.713167000038084,
+          "ms": 31.74787500000093,
           "markers": 4,
-          "corrected": 20,
-          "erasures": 21
+          "corrected": 15,
+          "erasures": 22
         },
         {
           "scenario": "occlusion20",
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 13.366625000024214,
+          "ms": 20.252333000000363,
           "markers": 4,
-          "corrected": 39,
+          "corrected": 32,
           "erasures": 40
         },
         {
@@ -2576,50 +2576,50 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 12.921209000051022,
+          "ms": 12.630083000000013,
           "markers": 4,
-          "corrected": 2,
-          "erasures": 2
+          "corrected": 7,
+          "erasures": 9
         },
         {
           "scenario": "crop",
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 3475.730833000038,
+          "ms": 698.8087500000001,
           "markers": 4,
-          "corrected": 7,
-          "erasures": 7
+          "corrected": 19,
+          "erasures": 19
         },
         {
           "scenario": "jpeg",
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 12.694041999988258,
+          "ms": 12.381249999998545,
           "markers": 4,
           "corrected": 0,
-          "erasures": 0
+          "erasures": 4
         },
         {
           "scenario": "shadow",
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 12.710749999969266,
+          "ms": 12.753458999999566,
           "markers": 4,
           "corrected": 0,
-          "erasures": 0
+          "erasures": 4
         },
         {
           "scenario": "invert",
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 6963.119999999995,
+          "ms": 2284.780375000002,
           "markers": 4,
           "corrected": 0,
-          "erasures": 0
+          "erasures": 4
         }
       ]
     },
@@ -2631,7 +2631,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 124.66541699999999,
+          "ms": 58.35924999997951,
           "markers": 4,
           "corrected": 0,
           "erasures": 8
@@ -2641,7 +2641,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 10.539874999999995,
+          "ms": 5.855417000013404,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -2651,7 +2651,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 7.325625000000002,
+          "ms": 5.69716700000572,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -2661,7 +2661,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 7.495167000000038,
+          "ms": 6.50099999998929,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -2671,7 +2671,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 6.88841599999995,
+          "ms": 6.037458000006154,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -2681,7 +2681,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 14.874416999999994,
+          "ms": 12.457750000001397,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -2691,7 +2691,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 16.23041699999999,
+          "ms": 12.329667000012705,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -2701,7 +2701,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 114.18899999999996,
+          "ms": 108.4864579999994,
           "markers": 4,
           "corrected": 0,
           "erasures": 2
@@ -2711,7 +2711,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 165.38687500000003,
+          "ms": 852.991040999972,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -2721,7 +2721,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 115.74512500000003,
+          "ms": 37.433416999992914,
           "markers": 4,
           "corrected": 19,
           "erasures": 29
@@ -2731,7 +2731,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 15.630583999999999,
+          "ms": 12.654458000004524,
           "markers": 4,
           "corrected": 36,
           "erasures": 37
@@ -2748,7 +2748,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 120.90650000000096,
+          "ms": 99.1605419999978,
           "markers": 4,
           "corrected": 0,
           "erasures": 8
@@ -2758,7 +2758,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2183.8735000000015,
+          "ms": 1861.9454160000023,
           "markers": 4,
           "corrected": 12,
           "erasures": 20
@@ -2768,17 +2768,17 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 25.669083000000683,
+          "ms": 35.474290999991354,
           "markers": 4,
           "corrected": 0,
-          "erasures": 10
+          "erasures": 14
         },
         {
           "scenario": "shadow",
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 13.188292000002548,
+          "ms": 13.433874999987893,
           "markers": 4,
           "corrected": 0,
           "erasures": 8
@@ -2788,7 +2788,7 @@
           "sample": 0,
           "pass": true,
           "wrongDecode": false,
-          "ms": 10687.911708,
+          "ms": 6548.681083000003,
           "markers": 4,
           "corrected": 0,
           "erasures": 8
@@ -2798,7 +2798,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.108124999998836,
+          "ms": 11.38783299998613,
           "markers": 4,
           "corrected": 0,
           "erasures": 6
@@ -2808,7 +2808,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 6.405166999997164,
+          "ms": 4.923000000009779,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -2818,7 +2818,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 4.472166999999899,
+          "ms": 4.697415999980876,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -2828,7 +2828,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 5.448291999993671,
+          "ms": 5.429541999998037,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -2838,7 +2838,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 4.8486659999980475,
+          "ms": 4.9574159999901894,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -2848,7 +2848,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.106791999998677,
+          "ms": 11.100207999988925,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -2858,7 +2858,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 13.804624999997031,
+          "ms": 11.010249999992084,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -2868,7 +2868,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 269.89108300000225,
+          "ms": 126.90862500001094,
           "markers": 4,
           "corrected": 0,
           "erasures": 2
@@ -2878,17 +2878,17 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 292.32291700000496,
+          "ms": 848.6581669999869,
           "markers": 4,
           "corrected": 0,
-          "erasures": 6
+          "erasures": 3
         },
         {
           "scenario": "occlusion10",
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.95879099999729,
+          "ms": 11.113542000006419,
           "markers": 4,
           "corrected": 21,
           "erasures": 28
@@ -2898,7 +2898,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.08350000000064,
+          "ms": 11.533832999994047,
           "markers": 4,
           "corrected": 29,
           "erasures": 34
@@ -2915,7 +2915,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 85.69812500000262,
+          "ms": 59.96454200000153,
           "markers": 4,
           "corrected": 0,
           "erasures": 6
@@ -2925,7 +2925,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 3021.1107090000005,
+          "ms": 1766.7445000000007,
           "markers": 4,
           "corrected": 13,
           "erasures": 19
@@ -2935,7 +2935,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 10.711333999999624,
+          "ms": 11.722917000006419,
           "markers": 4,
           "corrected": 0,
           "erasures": 7
@@ -2945,7 +2945,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 10.844291000001249,
+          "ms": 10.938832999992883,
           "markers": 4,
           "corrected": 0,
           "erasures": 10
@@ -2955,7 +2955,7 @@
           "sample": 1,
           "pass": true,
           "wrongDecode": false,
-          "ms": 10625.152749999994,
+          "ms": 6280.552625000011,
           "markers": 4,
           "corrected": 0,
           "erasures": 6
@@ -2965,7 +2965,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 13.591083999999682,
+          "ms": 11.647416000021622,
           "markers": 4,
           "corrected": 0,
           "erasures": 15
@@ -2975,7 +2975,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 5.486958000001323,
+          "ms": 5.6703749999869615,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -2985,7 +2985,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 4.5272079999995185,
+          "ms": 5.479916999989655,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -2995,7 +2995,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 5.088040999995428,
+          "ms": 5.93383300001733,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -3005,7 +3005,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 4.670583999999508,
+          "ms": 5.333082999975886,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -3015,7 +3015,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.526333000001614,
+          "ms": 11.90387500001816,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -3025,7 +3025,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.966332999996666,
+          "ms": 12.265167000005022,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -3035,7 +3035,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 228.93129199999385,
+          "ms": 113.5303750000312,
           "markers": 4,
           "corrected": 0,
           "erasures": 0
@@ -3045,7 +3045,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 83.01333399999567,
+          "ms": 797.8417500000214,
           "markers": 4,
           "corrected": 0,
           "erasures": 3
@@ -3055,7 +3055,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.154040999994322,
+          "ms": 11.089249999960884,
           "markers": 4,
           "corrected": 21,
           "erasures": 31
@@ -3065,7 +3065,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.028999999994994,
+          "ms": 12.939041000034194,
           "markers": 4,
           "corrected": 34,
           "erasures": 39
@@ -3082,7 +3082,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 105.51541600000928,
+          "ms": 70.36920800001826,
           "markers": 4,
           "corrected": 0,
           "erasures": 15
@@ -3092,7 +3092,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 2350.6977500000066,
+          "ms": 1161.2003329999861,
           "markers": 4,
           "corrected": 11,
           "erasures": 28
@@ -3102,17 +3102,17 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11.997832999986713,
+          "ms": 12.114417000033427,
           "markers": 4,
           "corrected": 0,
-          "erasures": 11
+          "erasures": 12
         },
         {
           "scenario": "shadow",
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 12.35450000000128,
+          "ms": 11.47608399996534,
           "markers": 4,
           "corrected": 0,
           "erasures": 15
@@ -3122,7 +3122,7 @@
           "sample": 2,
           "pass": true,
           "wrongDecode": false,
-          "ms": 11390.728625000003,
+          "ms": 6440.209916999971,
           "markers": 4,
           "corrected": 0,
           "erasures": 15

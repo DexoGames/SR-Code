@@ -1,6 +1,7 @@
+import {fingerprintMarks as classicPrintMarks} from './classic-print.js';
 import {triangleMarks} from './sky.js';
 import {homography,project} from '../vision.js';
-import {nativeMarks} from './index.js';
+import {nativeMarks, marksDependOnSize} from './index.js';
 import {polygonMetrics} from './shapes.js';
 
 const corners=[[0,0],[1000,0],[1000,1000],[0,1000]];
@@ -8,9 +9,14 @@ const dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
 const cross=(a,b,c)=>(b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]);
 
 export const models=[];
-for(let type=0;type<6;type++)for(let size=0;size<(type<2?4:1);size++)
-  models.push({type,size,marks:nativeMarks(type,size)});
+for (let type=0; type<6; type++) {
+  const sizeCount=marksDependOnSize(type)?4:1;
+  for (let size=0; size<sizeCount; size++) {
+    models.push({type,size,marks:nativeMarks(type,size)});
+  }
+}
 
+models.push({type:4,size:0,marks:classicPrintMarks(),classic:true});
 models.push({type:5,size:0,marks:triangleMarks(),classic:true});
 
 function hull(points){

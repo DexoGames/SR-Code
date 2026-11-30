@@ -1,6 +1,6 @@
 import {grayscale,project,sample} from './vision.js';
 import {decodeImage as readEarlier,readRegistered as registeredV5,recover} from './v5-scan.js';
-import {nativePattern} from './native/index.js';
+import {nativePattern, marksDependOnSize} from './native/index.js';
 import {models,regions,pagePoses,refinePage,refineContours,refineFeatures,testPose,featurePoses} from './native/localize.js';
 import {whiten} from './format.js';
 import {ANCHORS as previousCenters,bitSink} from './patterns/common.js';
@@ -34,14 +34,26 @@ function opticalSampler(at,H,marks) {
 }
 export function readRegistered(image,g,H,meta){
   if(meta.version===5)return registeredV5(image,g,H,meta);
-  const out=bitSink(),layout=nativePattern(meta.type,meta.size,meta.variant??0);
-  layout.read(opticalSampler(pixelReader(image,g,false),H,layout.marks),out);
-  return {...recover(out,{...meta,version:6}),H};
+  const at=pixelReader(image,g,false);
+  function readLayout(classic) {
+    const out=bitSink(),layout=nativePattern(meta.type,meta.size,meta.variant??0,classic);
+    layout.read(opticalSampler(at,H,layout.marks),out);
+    return {...recover(out,{...meta,version:6}),H};
+  }
+  try {
+    return readLayout(false);
+  } catch (error) {
+    if (meta.type!==4) {
+      throw error;
+    }
+    return readLayout(true);
+  }
 }
 
 function attempt(trial,at,start){
   const {model,H}=trial, optical=opticalSampler(at,H,model.marks);
-  const sizes=model.type<2?[model.size]:[0,1,2,3];
+  const sizeKnown=marksDependOnSize(model.type) && !model.classic;
+  const sizes=sizeKnown?[model.size]:[0,1,2,3];
   for(const size of sizes)for(let variant=0;variant<(model.type<2?1:4);variant++){
     const out=bitSink();
     nativePattern(model.type,size,variant,model.classic).read(optical,out);

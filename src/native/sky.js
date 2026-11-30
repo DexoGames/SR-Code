@@ -17,10 +17,6 @@ export function skyMarks(){
   ];
   return triangleMarks().map((group,i)=>{
     const {points,r,waist,rx,ry,tilt}=specs[i],p=group.center;
-    const body=points?Array.from({length:2*points},(_,j)=>{
-      const a=j*Math.PI/points-Math.PI/2,rad=j%2?r*waist:r;
-      return around(p,tilt,rad*Math.cos(a),rad*Math.sin(a)*(i===0?1.16:1));
-    }):ellipse(p,r*.72,r*.72);
     const window=i===0?[[-rx,0],[0,-ry],[rx,0],[0,ry]].map(([x,y])=>around(p,tilt,x,y)):ellipse(p,rx,ry,tilt);
     const m=feature(window,false,{band:5,outer:group.outer});
     // Sample the rays as well as the window so orientation participates in scoring.
@@ -30,8 +26,32 @@ export function skyMarks(){
       m.dark.push(ray(a,r*(waist+.12)));m.bright.push(ray(a+Math.PI/points,r*(waist+.21)));
     }
     m.draw=(ink,paper='#fff')=>{
-      const orbit=points?'':stroke(path(ellipse(p,39,12,tilt))+'Z',5,ink);
-      return group.outer.map(q=>dot(q,4,ink)).join('')+orbit+filled(body,ink)+filled(window,paper);
+      const transform=`translate(${p[0]} ${p[1]}) rotate(${tilt*180/Math.PI})`;
+      let art;
+      if(i===0){
+        // A long southern ray and curved shoulders give the pole star a direction.
+        art=`<path fill="${ink}" d="M0 -45 C3 -16 6 -7 38 0 C11 4 5 8 0 49 C-4 16 -7 6 -39 0 C-11 -4 -5 -13 0 -45Z"/>`+
+          stroke('M-2 -27L-3 -15M-23 -1L-12 -2M2 17L1 32',1.7,paper);
+      }else if(i===1){
+        art=`<path fill="${ink}" d="M0 -35 Q1 -36 2 -31 L10 -13 Q11 -11 14 -11 L33 -10 Q35 -10 32 -7 L17 6 Q15 8 16 11 L21 31 Q21 33 18 31 L1 20 Q0 19 -2 20 L-20 31 Q-22 32 -21 29 L-16 9 Q-15 7 -17 5 L-33 -8 Q-35 -11 -31 -11 L-12 -12 Q-10 -12 -9 -14Z"/>`+
+          Array.from({length:5},(_,k)=>
+            `<path transform="rotate(${72*k})" fill="${paper}" d="M0 -29 L0 -15 L-4 -12Z"/>`).join('');
+      }else if(i===2){
+        const flames=[];
+        for(let ray=0;ray<8;ray++){
+          const length=ray%2?32:38;
+          flames.push(`<path transform="rotate(${ray*45})" d="M-10 -16 C-12 -25 1 -25 2 -${length} C9 -26 0 -23 9 -16Z"/>`);
+        }
+        art=`<g fill="${ink}">${flames.join('')}<circle r="22"/></g>`+
+          stroke('M-17 1A17 17 0 0 1 -2 -17M15 7A17 17 0 0 1 7 15',1.6,paper);
+      }else{
+        // Interrupt the far rim behind the globe; the near lip crosses its lower hemisphere.
+        art=stroke('M-42 0C-42 -12 42 -12 42 0',4,ink)+
+          `<circle r="23" fill="${ink}"/>`+
+          stroke('M-13 -16Q0 -21 14 -15M-12 17Q0 21 12 17',1.8,paper)+
+          stroke('M-42 0C-41 17 41 17 42 0',8,paper)+stroke('M-42 0C-41 17 41 17 42 0',4.5,ink);
+      }
+      return `<g transform="${transform}">${art}</g>`+filled(window,paper);
     };
     return m;
   });
