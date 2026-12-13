@@ -43,7 +43,38 @@ function quad(points){
 
 // Find both ink islands and enclosed paper windows. Work at a reduced scale
 // for discovery; all final optical samples use the original image.
-export function regions(gray,width,height){
+// Last-resort discovery for faint codes. One global threshold splits a dark
+// phone body from everything else and loses a washed-out code, so here ink
+// is anything a few percent darker than its neighbourhood.
+function localFeatures(pixels,w,h,scale){
+  const binary=new Uint8Array(w*h),sums=new Float64Array((w+1)*(h+1)),r=Math.max(3,Math.round(Math.max(w,h)/40));
+  for(let y=0;y<h;y++){let row=0;for(let x=0;x<w;x++){row+=pixels[y*w+x];sums[(y+1)*(w+1)+x+1]=sums[y*(w+1)+x+1]+row;}}
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+    const x0=Math.max(0,x-r),x1=Math.min(w,x+r+1),y0=Math.max(0,y-r),y1=Math.min(h,y+r+1);
+    const mean=(sums[y1*(w+1)+x1]-sums[y0*(w+1)+x1]-sums[y1*(w+1)+x0]+sums[y0*(w+1)+x0])/((x1-x0)*(y1-y0));
+    binary[y*w+x]=pixels[y*w+x]>mean*.93-2?1:0;
+  }
+  const seen=new Uint8Array(w*h),queue=new Int32Array(w*h),features=[];
+  for(let start=0;start<binary.length;start++){
+    if(seen[start])continue;
+    const color=binary[start];let tail=1,sx=0,sy=0,minx=w,miny=h,maxx=0,maxy=0;
+    queue[0]=start;seen[start]=1;
+    for(let head=0;head<tail;head++){
+      const k=queue[head],x=k%w,y=Math.floor(k/w);
+      sx+=x;sy+=y;minx=Math.min(minx,x);maxx=Math.max(maxx,x);miny=Math.min(miny,y);maxy=Math.max(maxy,y);
+      if(x>0&&!seen[k-1]&&binary[k-1]===color){seen[k-1]=1;queue[tail++]=k-1;}
+      if(x<w-1&&!seen[k+1]&&binary[k+1]===color){seen[k+1]=1;queue[tail++]=k+1;}
+      if(y>0&&!seen[k-w]&&binary[k-w]===color){seen[k-w]=1;queue[tail++]=k-w;}
+      if(y<h-1&&!seen[k+w]&&binary[k+w]===color){seen[k+w]=1;queue[tail++]=k+w;}
+    }
+    if(tail<7||tail>binary.length*.13||minx===0||miny===0||maxx===w-1||maxy===h-1)continue;
+    const ratio=(maxx-minx+1)/(maxy-miny+1);
+    if(ratio<.08||ratio>12)continue;
+    features.push({center:[(sx/tail+.5)*scale,(sy/tail+.5)*scale],area:tail*scale*scale,positive:color===0});
+  }
+  return features;
+}
+export function regions(gray,width,height,{local=false}={}){
   const scale=Math.max(1,Math.max(width,height)/850),w=Math.ceil(width/scale),h=Math.ceil(height/scale);
   const pixels=new Uint8Array(w*h),hist=new Uint32Array(256);
   let total=0;
@@ -59,6 +90,7 @@ export function regions(gray,width,height){
     if(v>best){best=v;threshold=t;}
   }
   const seen=new Uint8Array(w*h),queue=new Int32Array(w*h),features=[],pages=[];
+  if(local)return {features:localFeatures(pixels,w,h,scale),pages,threshold,inkQuad:null};
   for(let i=0;i<pixels.length;i++)pixels[i]=pixels[i]>threshold?1:0;
   for(let start=0;start<pixels.length;start++){
     if(seen[start])continue;
@@ -172,12 +204,25 @@ export function refineFeatures(H,model,features){
 // Recover a frame when paper and background have the same colour. A pair of
 // matching native features proposes orientation and scale; two others finish
 // the projective fit. Optical contour checks reject accidental matches.
-export function featurePoses(model,features,width,height,at) {
+function affine3(pairs){
+  const [[p0,q0],[p1,q1],[p2,q2]]=pairs,ax=p1[0]-p0[0],ay=p1[1]-p0[1],bx=p2[0]-p0[0],by=p2[1]-p0[1],det=ax*by-ay*bx;
+  if(Math.abs(det)<1e-6)return null;
+  const row=k=>{
+    const u=q1[k]-q0[k],v=q2[k]-q0[k],a=(u*by-v*ay)/det,b=(v*ax-u*bx)/det;
+    return [a,b,q0[k]-a*p0[0]-b*p0[1]];
+  };
+  return [...row(0),...row(1),0,0,1];
+}
+// loose: a last resort for faint or partly hidden codes. The code may fill
+// only part of a crop, three marks may fix the pose, and the marks' optical
+// contrast may be low.
+export function featurePoses(model,features,width,height,at,{loose=false}={}) {
   const {marks}=model;
   const lists=marks.map(m=>{
     const expected=m.area*(Math.min(width,height)/1000)**2;
+    const misfit=loose?f=>Math.max(0,Math.log(f.area/expected),Math.log(expected*.3/f.area)):f=>Math.abs(Math.log(f.area/expected));
     return features.filter(f=>f.positive===m.positive&&f.area>expected*.043&&f.area<expected*3.2)
-      .sort((a,b)=>Math.abs(Math.log(a.area/expected))-Math.abs(Math.log(b.area/expected))).slice(0,64);
+      .sort((a,b)=>misfit(a)-misfit(b)).slice(0,loose?80:64);
   });
   const results=[];
   for(const [first,second] of [[0,2],[1,3]]){
@@ -206,12 +251,20 @@ export function featurePoses(model,features,width,height,at) {
           const trial=testPose(affine,model,at);
           if(trial.good>=2&&trial.score>.35)results.push(trial);
         }
+        const found=ms.map((f,i)=>f?i:-1).filter(i=>i>=0);
+        if(loose&&found.length===3&&new Set(found.map(i=>ms[i])).size===3){
+          const A=affine3(found.map(i=>[marks[i].center,ms[i].center]));
+          if(A&&found.every(i=>Math.abs(Math.log(jacobian(A,marks[i].center)*marks[i].area/ms[i].area))<.55)){
+            const trial=testPose(A,model,at);
+            if(trial.good>=3&&trial.score>.08)results.push(trial);
+          }
+        }
         if(ms.some(m=>!m)||new Set(ms).size<4)continue;
         try{
           const H=homography(marks.map((m,i)=>[m.center,ms[i].center]));
           if(marks.some((m,i)=>Math.abs(Math.log(jacobian(H,m.center)*m.area/ms[i].area))>.55))continue;
           const trial=testPose(fit(model,ms,H),model,at);
-          if(trial.good>=3&&trial.score>.27)results.push(trial);
+          if(trial.good>=3&&trial.score>(loose?.08:.27))results.push(trial);
         }catch{}
       }
     }

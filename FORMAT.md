@@ -12,12 +12,12 @@ Exports use a 1000-unit drawing plane and native widths of 968, 1400, 1976 and 2
 | 1 | Pebble | 2N² bits in opening positions and four-site mergers | Round stones with off-centre openings |
 | 2 | Coral | Four selectable rib lengths per cup | The scalloped openings of mature corallites |
 | 3 | Knot | N²/2 crossings in rope traversal order, each early or late and over or under | Three lobe windows and the central opening of the trefoil |
-| 4 | Fingerprint | N²/2 sections with four positions for a ridge ending, bridge or island | Four tapered windows enclosed by interior ridges |
+| 4 | Fingerprint | N²/2 ridge breaks, each at one of four slots along a ridge | Four lakes: a ridge splits round a small eye and rejoins |
 | 5 | Constellation | Two position bits for each of ceil(0.345N²) movable stars. Each remaining bit selects a distinct legal link. | Wishing star, five-point star, sunburst and ringed planet |
 
 Weave reserves naturally closed curves. Pebble packs regular stones first and dedicates four normal footprints to each possible merger. A merged stone carries its opening directly. An unmerged group repeats the opening on its four stones. Knot assigns addresses along closed cords and leaves smooth runs through the central overpasses. The final four styles derive their geometry variants from two protected stream bits at offset 64 × blockCount.
 
-Fingerprint follows an elongated loop towards the heel. Bridges cross along the local normal, and short islands follow the ridge tangent. Medium and larger prints group nearby symbols into the same codeword to limit the effect of a blot. The scanner also recognises earlier v6 prints with four windows on the outer ridge.
+Fingerprint ridges are evenly spaced streamlines of a loop-and-delta orientation field (the zero-pole model), traced with arithmetic and square roots only so every browser derives the same geometry. Ridge pitch is 21.5, 19.5, 17.5 and 16 units for S to XL; ridges are half a pitch wide. Each symbol is a break at one of four equal slots along a ridge, about 18, 14, 12.5 and 10 units long from S to XL. Sites avoid the core, the delta and the lakes. The layout finds a tenth more sites than symbols and leaves the most central as whole ridges, so the core stays unbroken and a blot over the middle erases less. Symbols follow a Z-order curve, so nearby symbols share a codeword. The layout ignores the variant bits. The lakes are traced first and do not depend on the data. The scanner also recognises the earliest v6 prints with four windows on the outer ridge. Prints made with the intermediate design of islands and bridges no longer read.
 
 Constellation orders star centres and link midpoints in concentric bands, each 1.6 times the nominal star spacing in width. Within a band it sorts by polar angle from the drawing centre. Both position bits of a star stay together, so a covered patch tends to affect fewer codewords. Four different guide silhouettes contain light windows for registration. The reader also tries the original v6 triangular guides and their original bit ordering.
 
@@ -26,6 +26,8 @@ Constellation checks each proposed edge at both ends against every existing neig
 ## Registration
 
 The geometry and optical samplers live in `src/native/`. Each layout describes ink islands or enclosed paper windows in its own artwork. The reader proposes alignments from image or page bounds and from corresponding connected components. It refines page edges and native contours, measures ink and paper locally, then samples the data. The recovered header, error correction and CRC verify each format hypothesis. Earlier ring-based codes retain their corresponding readers.
+
+Camera frames are searched for compact regions of fine texture, measured a few times above the frame's noise floor; small regions are read from enlarged crops (`src/roi.js`). Pose hypotheses are tried in turn across styles, so one style's accidental matches cannot crowd out another's. A pose that reads with some conviction but does not decode is kept. Once every pose has failed, the most convincing are aligned finely by moving the four corners to maximise the mean separation of the bit states, then decoded again. As a last resort, camera frames are searched again with a local threshold for faint features and with poses fixed by three marks.
 
 ## Camera snapshots
 

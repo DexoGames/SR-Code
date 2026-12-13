@@ -10,7 +10,7 @@ Special Response (SR) Code is a browser-local generator and pixel reader for six
 | Pebble | Openings in near-round pebbles, with four regular stones sometimes merging into one larger stone. |
 | Coral | Long and short ribs growing inward from a colony of coral cups. |
 | Knot | The timing and over–under order of crossings along ropes threaded through a trefoil. |
-| Fingerprint | Ridge endings, islands and short bridges. |
+| Fingerprint | Breaks in the ridges of a loop-and-delta print. |
 | Constellation | Star positions and selectable links with a 30° minimum junction angle. |
 
 ## Capacity trade-off
@@ -36,6 +36,7 @@ Node 22+, with esbuild for the browser bundles and sharp for image tests:
 npm ci
 npm test
 npm run benchmark
+npm run lab
 npm run build
 npm run dev
 ```
@@ -50,7 +51,7 @@ GitHub Actions builds and publishes `dist/` to [sr.dexo.games](https://sr.dexo.g
 
 ## Reading
 
-The reader uses ordinary yarn loops, rounded stones, mature coral cups, trefoil windows, ridge lakes or four distinct celestial silhouettes to fit a projective transform. A visible page edge can help establish the initial pose. Ink and paper samples from the design calibrate the optical read. Reed–Solomon correction and checksum verification precede display.
+The reader uses ordinary yarn loops, rounded stones, mature coral cups, trefoil windows, ridge lakes or four distinct celestial silhouettes to fit a projective transform. A visible page edge can help establish the initial pose. A code that fills only part of a camera frame is read from an enlarged crop. When the guide features place it only roughly, the reader nudges the corners until the data reads most decisively. Ink and paper samples from the design calibrate the optical read. Reed–Solomon correction and checksum verification precede display.
 
 The camera requests high resolution and continuous focus when available. It ranks three independent snapshots taken roughly 45 ms apart and tries the sharpest first. The last detected region guides sharpness scoring for up to 1.5 seconds. **Save frame** exports the attempted snapshot.
 
@@ -60,6 +61,8 @@ The camera requests high resolution and continuous focus when available. It rank
 
 Small Constellation must recover full payloads from 360-pixel captures with rotation, 1-pixel Gaussian blur and 6% of the field covered at the same time. The suite exercises all four layouts and correction levels at six angles, with coverage over the centre or one of the four guides. Every style must also pass a small-format combined-damage check.
 
-The comparison view reports three messages per style and condition, including failed reads. The camera tests simulate oblique prints with ink spread or ink loss. Physical printer and camera performance remains unmeasured.
+The comparison view reports three messages per style and condition, including failed reads. The camera tests simulate oblique prints with ink spread or ink loss.
+
+`npm run lab` simulates realistic captures and writes `test-output/lab/report.html`. A phone screen shown to a laptop webcam, a monitor photographed by a phone, laser, inkjet, faded and thermal prints, a label on a bottle, glare, low light, stickers, thumbs, scribbles, stains, chat-app recompression and screenshots are each drawn from seeded random ranges. The simulation works in linear light: display glow and reflections, printer dot gain and streaks, perspective, defocus, shake, veiling glare, exposure clipping, Bayer demosaicing, noise, sharpening and JPEG. Sweeps raise one problem at a time until each style fails. `--quick` runs a smaller set; `--styles=fingerprint` limits the styles. The camera models are not yet calibrated against real frames.
 
 See [the format specification](FORMAT.md), [image results](public/benchmark.json) and [camera results](public/webcam-benchmark.json).

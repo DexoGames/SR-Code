@@ -12,7 +12,8 @@ const cache=new Map(),guideCache=new Map();
 export function nativePattern(type,size,variant=0,classic=false){
   const key=[type,size,variant,classic].join('/');
   if(!cache.has(key)){
-    if(cache.size>=12)cache.delete(cache.keys().next().value);
+    // One reading pass visits every size and variant of a style: keep them all.
+    if(cache.size>=112)cache.delete(cache.keys().next().value);
     const factory=type===4&&classic?classicPrint:factories[type];
     cache.set(key,factory(logicalGrid(type,size),variant,classic));
   }
