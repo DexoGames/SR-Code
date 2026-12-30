@@ -1,6 +1,9 @@
 import { EXTENT, FIELD } from './patterns/common.js';
 import { TYPES, SIZES, LEVELS, plan, encode, encodeSequence, assemble } from './format.js';
 import { toNativeSVG, geometry } from './render.js';
+import { startCounting } from './dexo-count.js';
+
+startCounting('sr');
 
 const $ = id => document.getElementById(id);
 const state = { type: 0, size: 0, level: 2, codes: [], part: 0, file: null, fileName: '', stream: null, base: null, decoded: null, parts: new Map() };
