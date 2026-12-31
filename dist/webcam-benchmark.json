@@ -177,189 +177,189 @@
           "scenario": "combined",
           "pass": true,
           "wrongDecode": false,
-          "ms": 399.35341700000004
+          "ms": 331.73354200000006
         },
         {
           "sample": 0,
           "scenario": "offset",
           "pass": true,
           "wrongDecode": false,
-          "ms": 73.83079199999997
+          "ms": 95.97891699999991
         },
         {
           "sample": 0,
           "scenario": "tilted",
           "pass": true,
           "wrongDecode": false,
-          "ms": 45.14745800000003
+          "ms": 74.74204099999997
         },
         {
           "sample": 0,
           "scenario": "shadow",
           "pass": true,
           "wrongDecode": false,
-          "ms": 27.848625000000084
+          "ms": 102.69962499999997
         },
         {
           "sample": 0,
           "scenario": "moire",
           "pass": true,
           "wrongDecode": false,
-          "ms": 25.555249999999887
+          "ms": 38.52516700000001
         },
         {
           "sample": 0,
           "scenario": "medium",
           "pass": true,
           "wrongDecode": false,
-          "ms": 36.82079199999998
+          "ms": 40.49299999999994
         },
         {
           "sample": 0,
           "scenario": "small",
           "pass": true,
           "wrongDecode": false,
-          "ms": 50.82941600000004
+          "ms": 965.6739580000001
         },
         {
           "sample": 0,
           "scenario": "inkspread",
           "pass": true,
           "wrongDecode": false,
-          "ms": 29.892459000000144
+          "ms": 36.43249999999989
         },
         {
           "sample": 0,
           "scenario": "inkloss",
           "pass": true,
           "wrongDecode": false,
-          "ms": 25.15045800000007
+          "ms": 29.34658300000001
         },
         {
           "sample": 1,
           "scenario": "combined",
           "pass": true,
           "wrongDecode": false,
-          "ms": 98.02458300000012
+          "ms": 23.86345799999981
         },
         {
           "sample": 1,
           "scenario": "offset",
           "pass": true,
           "wrongDecode": false,
-          "ms": 64.06341699999984
+          "ms": 61.30508299999974
         },
         {
           "sample": 1,
           "scenario": "tilted",
           "pass": true,
           "wrongDecode": false,
-          "ms": 43.31483299999991
+          "ms": 31.127457999999933
         },
         {
           "sample": 1,
           "scenario": "shadow",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.779417000000194
+          "ms": 37.00820799999974
         },
         {
           "sample": 1,
           "scenario": "moire",
           "pass": true,
           "wrongDecode": false,
-          "ms": 28.96900000000005
+          "ms": 29.068125000000236
         },
         {
           "sample": 1,
           "scenario": "medium",
           "pass": true,
           "wrongDecode": false,
-          "ms": 25.99324999999999
+          "ms": 33.12291699999969
         },
         {
           "sample": 1,
           "scenario": "small",
           "pass": true,
           "wrongDecode": false,
-          "ms": 31.00045900000032
+          "ms": 206.92250000000013
         },
         {
           "sample": 1,
           "scenario": "inkspread",
           "pass": true,
           "wrongDecode": false,
-          "ms": 37.23720800000001
+          "ms": 32.76195800000005
         },
         {
           "sample": 1,
           "scenario": "inkloss",
           "pass": true,
           "wrongDecode": false,
-          "ms": 26.38045800000009
+          "ms": 40.79487500000005
         },
         {
           "sample": 2,
           "scenario": "combined",
           "pass": true,
           "wrongDecode": false,
-          "ms": 155.0852920000002
+          "ms": 108.66162500000019
         },
         {
           "sample": 2,
           "scenario": "offset",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.27558399999998
+          "ms": 29.24704200000042
         },
         {
           "sample": 2,
           "scenario": "tilted",
           "pass": true,
           "wrongDecode": false,
-          "ms": 19.55141700000013
+          "ms": 31.900167000000238
         },
         {
           "sample": 2,
           "scenario": "shadow",
           "pass": true,
           "wrongDecode": false,
-          "ms": 47.038916999999856
+          "ms": 31.350832999999966
         },
         {
           "sample": 2,
           "scenario": "moire",
           "pass": true,
           "wrongDecode": false,
-          "ms": 24.6059580000001
+          "ms": 31.904250000000502
         },
         {
           "sample": 2,
           "scenario": "medium",
           "pass": true,
           "wrongDecode": false,
-          "ms": 19.25991699999986
+          "ms": 30.448292000000038
         },
         {
           "sample": 2,
           "scenario": "small",
           "pass": true,
           "wrongDecode": false,
-          "ms": 19.79275000000007
+          "ms": 404.4480830000002
         },
         {
           "sample": 2,
           "scenario": "inkspread",
           "pass": true,
           "wrongDecode": false,
-          "ms": 26.25591600000007
+          "ms": 37.814291000000594
         },
         {
           "sample": 2,
           "scenario": "inkloss",
           "pass": true,
           "wrongDecode": false,
-          "ms": 25.5346669999999
+          "ms": 29.324416999999812
         }
       ]
     },
@@ -371,189 +371,189 @@
           "scenario": "combined",
           "pass": true,
           "wrongDecode": false,
-          "ms": 164.6333340000001
+          "ms": 127.79466699999921
         },
         {
           "sample": 0,
           "scenario": "offset",
           "pass": true,
           "wrongDecode": false,
-          "ms": 32.38041700000031
+          "ms": 28.886249999999563
         },
         {
           "sample": 0,
           "scenario": "tilted",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.911583000000064
+          "ms": 28.900166999999783
         },
         {
           "sample": 0,
           "scenario": "shadow",
           "pass": true,
           "wrongDecode": false,
-          "ms": 37.01483299999927
+          "ms": 50.305999999999585
         },
         {
           "sample": 0,
           "scenario": "moire",
           "pass": true,
           "wrongDecode": false,
-          "ms": 26.783166999999594
+          "ms": 29.816874999999527
         },
         {
           "sample": 0,
           "scenario": "medium",
           "pass": true,
           "wrongDecode": false,
-          "ms": 35.20595899999989
+          "ms": 44.913792000000285
         },
         {
           "sample": 0,
           "scenario": "small",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.937958999999864
+          "ms": 185.17404199999964
         },
         {
           "sample": 0,
           "scenario": "inkspread",
           "pass": true,
           "wrongDecode": false,
-          "ms": 24.837499999999636
+          "ms": 28.450957999999446
         },
         {
           "sample": 0,
           "scenario": "inkloss",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.515416999999616
+          "ms": 32.70408300000054
         },
         {
           "sample": 1,
           "scenario": "combined",
           "pass": true,
           "wrongDecode": false,
-          "ms": 124.82791699999962
+          "ms": 119.35500000000047
         },
         {
           "sample": 1,
           "scenario": "offset",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.49354200000016
+          "ms": 44.87483299999985
         },
         {
           "sample": 1,
           "scenario": "tilted",
           "pass": true,
           "wrongDecode": false,
-          "ms": 36.815042000000176
+          "ms": 32.28974999999991
         },
         {
           "sample": 1,
           "scenario": "shadow",
           "pass": true,
           "wrongDecode": false,
-          "ms": 24.372457999999824
+          "ms": 29.331207999999606
         },
         {
           "sample": 1,
           "scenario": "moire",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.685042000000067
+          "ms": 43.115208000000166
         },
         {
           "sample": 1,
           "scenario": "medium",
           "pass": true,
           "wrongDecode": false,
-          "ms": 24.385959000000184
+          "ms": 31.91479200000049
         },
         {
           "sample": 1,
           "scenario": "small",
           "pass": true,
           "wrongDecode": false,
-          "ms": 24.24620800000048
+          "ms": 187.87483300000076
         },
         {
           "sample": 1,
           "scenario": "inkspread",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.441874999999527
+          "ms": 30.76812500000051
         },
         {
           "sample": 1,
           "scenario": "inkloss",
           "pass": true,
           "wrongDecode": false,
-          "ms": 25.184000000000196
+          "ms": 36.91987499999959
         },
         {
           "sample": 2,
           "scenario": "combined",
           "pass": true,
           "wrongDecode": false,
-          "ms": 53.060875000000124
+          "ms": 19.010958999999275
         },
         {
           "sample": 2,
           "scenario": "offset",
           "pass": true,
           "wrongDecode": false,
-          "ms": 24.3994160000002
+          "ms": 28.779916000000412
         },
         {
           "sample": 2,
           "scenario": "tilted",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.430041999999958
+          "ms": 44.886375000000044
         },
         {
           "sample": 2,
           "scenario": "shadow",
           "pass": true,
           "wrongDecode": false,
-          "ms": 25.649790999999823
+          "ms": 32.23895799999991
         },
         {
           "sample": 2,
           "scenario": "moire",
           "pass": true,
           "wrongDecode": false,
-          "ms": 24.458416999999827
+          "ms": 29.721542000000227
         },
         {
           "sample": 2,
           "scenario": "medium",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.627207999999882
+          "ms": 43.2690419999999
         },
         {
           "sample": 2,
           "scenario": "small",
           "pass": true,
           "wrongDecode": false,
-          "ms": 54.92199999999957
+          "ms": 208.9209580000006
         },
         {
           "sample": 2,
           "scenario": "inkspread",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.506666999999652
+          "ms": 34.950166000000536
         },
         {
           "sample": 2,
           "scenario": "inkloss",
           "pass": true,
           "wrongDecode": false,
-          "ms": 25.446500000000015
+          "ms": 30.901834000000235
         }
       ]
     },
@@ -565,189 +565,189 @@
           "scenario": "combined",
           "pass": true,
           "wrongDecode": false,
-          "ms": 228.87737500000003
+          "ms": 228.4985829999987
         },
         {
           "sample": 0,
           "scenario": "offset",
           "pass": true,
           "wrongDecode": false,
-          "ms": 38.93120900000031
+          "ms": 45.11112499999945
         },
         {
           "sample": 0,
           "scenario": "tilted",
           "pass": true,
           "wrongDecode": false,
-          "ms": 25.235374999999294
+          "ms": 40.20908299999974
         },
         {
           "sample": 0,
           "scenario": "shadow",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.529333999999835
+          "ms": 41.58045899999888
         },
         {
           "sample": 0,
           "scenario": "moire",
           "pass": true,
           "wrongDecode": false,
-          "ms": 24.54858400000012
+          "ms": 43.234583000001294
         },
         {
           "sample": 0,
           "scenario": "medium",
           "pass": true,
           "wrongDecode": false,
-          "ms": 26.334083000000646
+          "ms": 57.23533300000054
         },
         {
           "sample": 0,
           "scenario": "small",
           "pass": true,
           "wrongDecode": false,
-          "ms": 19.82524999999987
+          "ms": 141.45416699999987
         },
         {
           "sample": 0,
           "scenario": "inkspread",
           "pass": true,
           "wrongDecode": false,
-          "ms": 29.149083000000246
+          "ms": 36.240750000000844
         },
         {
           "sample": 0,
           "scenario": "inkloss",
           "pass": true,
           "wrongDecode": false,
-          "ms": 38.706333000000086
+          "ms": 36.23199999999997
         },
         {
           "sample": 1,
           "scenario": "combined",
           "pass": true,
           "wrongDecode": false,
-          "ms": 1273.5790000000015
+          "ms": 348.1506669999999
         },
         {
           "sample": 1,
           "scenario": "offset",
           "pass": true,
           "wrongDecode": false,
-          "ms": 45.13062499999978
+          "ms": 58.16583299999911
         },
         {
           "sample": 1,
           "scenario": "tilted",
           "pass": true,
           "wrongDecode": false,
-          "ms": 21.911583000000974
+          "ms": 42.01375000000007
         },
         {
           "sample": 1,
           "scenario": "shadow",
           "pass": true,
           "wrongDecode": false,
-          "ms": 31.401625000000422
+          "ms": 35.00312500000109
         },
         {
           "sample": 1,
           "scenario": "moire",
           "pass": true,
           "wrongDecode": false,
-          "ms": 68.2369579999995
+          "ms": 41.22166599999946
         },
         {
           "sample": 1,
           "scenario": "medium",
           "pass": true,
           "wrongDecode": false,
-          "ms": 26.38524999999936
+          "ms": 42.45920800000022
         },
         {
           "sample": 1,
           "scenario": "small",
           "pass": true,
           "wrongDecode": false,
-          "ms": 19.823209000000134
+          "ms": 152.79579199999898
         },
         {
           "sample": 1,
           "scenario": "inkspread",
           "pass": true,
           "wrongDecode": false,
-          "ms": 21.707915999999386
+          "ms": 39.73920899999939
         },
         {
           "sample": 1,
           "scenario": "inkloss",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.948374999999942
+          "ms": 40.899083000000246
         },
         {
           "sample": 2,
           "scenario": "combined",
           "pass": true,
           "wrongDecode": false,
-          "ms": 1227.153166
+          "ms": 287.7191249999996
         },
         {
           "sample": 2,
           "scenario": "offset",
           "pass": true,
           "wrongDecode": false,
-          "ms": 20.15191700000105
+          "ms": 40.707791000000725
         },
         {
           "sample": 2,
           "scenario": "tilted",
           "pass": true,
           "wrongDecode": false,
-          "ms": 21.899332999999388
+          "ms": 63.815582999999606
         },
         {
           "sample": 2,
           "scenario": "shadow",
           "pass": true,
           "wrongDecode": false,
-          "ms": 19.720166999999492
+          "ms": 166.4742920000008
         },
         {
           "sample": 2,
           "scenario": "moire",
           "pass": true,
           "wrongDecode": false,
-          "ms": 19.09991599999921
+          "ms": 82.36987500000032
         },
         {
           "sample": 2,
           "scenario": "medium",
           "pass": true,
           "wrongDecode": false,
-          "ms": 19.270542000000205
+          "ms": 43.81999999999971
         },
         {
           "sample": 2,
           "scenario": "small",
           "pass": true,
           "wrongDecode": false,
-          "ms": 18.536292000000685
+          "ms": 172.59979100000055
         },
         {
           "sample": 2,
           "scenario": "inkspread",
           "pass": true,
           "wrongDecode": false,
-          "ms": 18.718292000001384
+          "ms": 32.45062500000131
         },
         {
           "sample": 2,
           "scenario": "inkloss",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.052332999999635
+          "ms": 45.68274999999994
         }
       ]
     },
@@ -759,189 +759,189 @@
           "scenario": "combined",
           "pass": true,
           "wrongDecode": false,
-          "ms": 558.2429169999996
+          "ms": 2064.993208
         },
         {
           "sample": 0,
           "scenario": "offset",
           "pass": true,
           "wrongDecode": false,
-          "ms": 32.35416699999951
+          "ms": 38.49399999999878
         },
         {
           "sample": 0,
           "scenario": "tilted",
           "pass": true,
           "wrongDecode": false,
-          "ms": 25.73620800000026
+          "ms": 91.86049999999886
         },
         {
           "sample": 0,
           "scenario": "shadow",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.611416000001554
+          "ms": 50.9909579999985
         },
         {
           "sample": 0,
           "scenario": "moire",
           "pass": true,
           "wrongDecode": false,
-          "ms": 24.64087499999914
+          "ms": 65.78712499999892
         },
         {
           "sample": 0,
           "scenario": "medium",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.16241699999955
+          "ms": 57.675624999999854
         },
         {
           "sample": 0,
           "scenario": "small",
           "pass": true,
           "wrongDecode": false,
-          "ms": 20.917124999999942
+          "ms": 173.25083400000221
         },
         {
           "sample": 0,
           "scenario": "inkspread",
           "pass": true,
           "wrongDecode": false,
-          "ms": 26.17816700000003
+          "ms": 33.408707999999024
         },
         {
           "sample": 0,
           "scenario": "inkloss",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.81224999999904
+          "ms": 45.485208000001876
         },
         {
           "sample": 1,
           "scenario": "combined",
           "pass": true,
           "wrongDecode": false,
-          "ms": 949.9918749999997
+          "ms": 613.4122080000016
         },
         {
           "sample": 1,
           "scenario": "offset",
           "pass": true,
           "wrongDecode": false,
-          "ms": 25.840707999999722
+          "ms": 95.80395800000042
         },
         {
           "sample": 1,
           "scenario": "tilted",
           "pass": true,
           "wrongDecode": false,
-          "ms": 25.693749999998545
+          "ms": 59.37312500000189
         },
         {
           "sample": 1,
           "scenario": "shadow",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.63970899999913
+          "ms": 36.85037499999817
         },
         {
           "sample": 1,
           "scenario": "moire",
           "pass": true,
           "wrongDecode": false,
-          "ms": 28.06695899999977
+          "ms": 49.914166999999
         },
         {
           "sample": 1,
           "scenario": "medium",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.56029099999978
+          "ms": 40.520791999999346
         },
         {
           "sample": 1,
           "scenario": "small",
           "pass": true,
           "wrongDecode": false,
-          "ms": 49.462540999998964
+          "ms": 221.33041599999706
         },
         {
           "sample": 1,
           "scenario": "inkspread",
           "pass": true,
           "wrongDecode": false,
-          "ms": 26.5367499999993
+          "ms": 41.99883299999783
         },
         {
           "sample": 1,
           "scenario": "inkloss",
           "pass": true,
           "wrongDecode": false,
-          "ms": 19.91320900000028
+          "ms": 51.79533399999855
         },
         {
           "sample": 2,
           "scenario": "combined",
           "pass": true,
           "wrongDecode": false,
-          "ms": 731.4121659999983
+          "ms": 606.7907080000004
         },
         {
           "sample": 2,
           "scenario": "offset",
           "pass": true,
           "wrongDecode": false,
-          "ms": 27.365207999999257
+          "ms": 61.21112499999799
         },
         {
           "sample": 2,
           "scenario": "tilted",
           "pass": true,
           "wrongDecode": false,
-          "ms": 24.852332999998907
+          "ms": 73.91049999999814
         },
         {
           "sample": 2,
           "scenario": "shadow",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.11975000000166
+          "ms": 36.24883300000147
         },
         {
           "sample": 2,
           "scenario": "moire",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.181875000002037
+          "ms": 38.22595799999908
         },
         {
           "sample": 2,
           "scenario": "medium",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.51129099999889
+          "ms": 32.21283299999777
         },
         {
           "sample": 2,
           "scenario": "small",
           "pass": true,
           "wrongDecode": false,
-          "ms": 48.165209000002505
+          "ms": 242.31650000000081
         },
         {
           "sample": 2,
           "scenario": "inkspread",
           "pass": true,
           "wrongDecode": false,
-          "ms": 24.92425000000003
+          "ms": 42.556791000002704
         },
         {
           "sample": 2,
           "scenario": "inkloss",
           "pass": true,
           "wrongDecode": false,
-          "ms": 20.20850000000064
+          "ms": 61.894749999999476
         }
       ]
     },
@@ -953,189 +953,189 @@
           "scenario": "combined",
           "pass": true,
           "wrongDecode": false,
-          "ms": 341.25937500000146
+          "ms": 173.32754199999908
         },
         {
           "sample": 0,
           "scenario": "offset",
           "pass": true,
           "wrongDecode": false,
-          "ms": 35.21224999999686
+          "ms": 76.6674579999999
         },
         {
           "sample": 0,
           "scenario": "tilted",
           "pass": true,
           "wrongDecode": false,
-          "ms": 25.89312500000233
+          "ms": 61.36675000000105
         },
         {
           "sample": 0,
           "scenario": "shadow",
           "pass": true,
           "wrongDecode": false,
-          "ms": 39.297332999998616
+          "ms": 41.64400000000023
         },
         {
           "sample": 0,
           "scenario": "moire",
           "pass": true,
           "wrongDecode": false,
-          "ms": 29.4084580000017
+          "ms": 42.69183300000077
         },
         {
           "sample": 0,
           "scenario": "medium",
           "pass": true,
           "wrongDecode": false,
-          "ms": 38.90875000000233
+          "ms": 37.28274999999849
         },
         {
           "sample": 0,
           "scenario": "small",
           "pass": true,
           "wrongDecode": false,
-          "ms": 24.399625000001834
+          "ms": 154.82041599999866
         },
         {
           "sample": 0,
           "scenario": "inkspread",
           "pass": true,
           "wrongDecode": false,
-          "ms": 43.600249999999505
+          "ms": 36.89875000000029
         },
         {
           "sample": 0,
           "scenario": "inkloss",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.587917000000743
+          "ms": 34.20087500000227
         },
         {
           "sample": 1,
           "scenario": "combined",
           "pass": true,
           "wrongDecode": false,
-          "ms": 331.28499999999985
+          "ms": 99.2755419999994
         },
         {
           "sample": 1,
           "scenario": "offset",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.162374999999884
+          "ms": 42.278667000002315
         },
         {
           "sample": 1,
           "scenario": "tilted",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.18908300000112
+          "ms": 67.24045800000022
         },
         {
           "sample": 1,
           "scenario": "shadow",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.829666999998153
+          "ms": 35.25604200000089
         },
         {
           "sample": 1,
           "scenario": "moire",
           "pass": true,
           "wrongDecode": false,
-          "ms": 24.082125000000815
+          "ms": 44.16966700000194
         },
         {
           "sample": 1,
           "scenario": "medium",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.683124999999563
+          "ms": 30.851792000001296
         },
         {
           "sample": 1,
           "scenario": "small",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.96679199999926
+          "ms": 194.69070799999827
         },
         {
           "sample": 1,
           "scenario": "inkspread",
           "pass": true,
           "wrongDecode": false,
-          "ms": 51.64279200000237
+          "ms": 32.248625000000175
         },
         {
           "sample": 1,
           "scenario": "inkloss",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.403417000001355
+          "ms": 33.16329200000109
         },
         {
           "sample": 2,
           "scenario": "combined",
           "pass": true,
           "wrongDecode": false,
-          "ms": 760.473667000002
+          "ms": 161.60337499999878
         },
         {
           "sample": 2,
           "scenario": "offset",
           "pass": true,
           "wrongDecode": false,
-          "ms": 24.41254199999821
+          "ms": 33.977333000002545
         },
         {
           "sample": 2,
           "scenario": "tilted",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.188958000002458
+          "ms": 38.69054099999994
         },
         {
           "sample": 2,
           "scenario": "shadow",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.64533400000073
+          "ms": 41.342083000003186
         },
         {
           "sample": 2,
           "scenario": "moire",
           "pass": true,
           "wrongDecode": false,
-          "ms": 24.879582999998092
+          "ms": 51.80079199999818
         },
         {
           "sample": 2,
           "scenario": "medium",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.38312500000029
+          "ms": 56.95712499999718
         },
         {
           "sample": 2,
           "scenario": "small",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.39099999999962
+          "ms": 158.97891700000037
         },
         {
           "sample": 2,
           "scenario": "inkspread",
           "pass": true,
           "wrongDecode": false,
-          "ms": 40.67033299999821
+          "ms": 52.77074999999968
         },
         {
           "sample": 2,
           "scenario": "inkloss",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.987417000000278
+          "ms": 53.08504199999879
         }
       ]
     },
@@ -1147,189 +1147,189 @@
           "scenario": "combined",
           "pass": true,
           "wrongDecode": false,
-          "ms": 33.89179200000217
+          "ms": 122.75808300000062
         },
         {
           "sample": 0,
           "scenario": "offset",
           "pass": true,
           "wrongDecode": false,
-          "ms": 21.28937500000029
+          "ms": 335.5635000000002
         },
         {
           "sample": 0,
           "scenario": "tilted",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.98883399999977
+          "ms": 195.2190840000003
         },
         {
           "sample": 0,
           "scenario": "shadow",
           "pass": true,
           "wrongDecode": false,
-          "ms": 23.060499999999593
+          "ms": 259.72558299999946
         },
         {
           "sample": 0,
           "scenario": "moire",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.999416999999085
+          "ms": 246.19558300000062
         },
         {
           "sample": 0,
           "scenario": "medium",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.546417000001384
+          "ms": 2012.7976249999992
         },
         {
           "sample": 0,
           "scenario": "small",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.505750000000262
+          "ms": 136.71229099999982
         },
         {
           "sample": 0,
           "scenario": "inkspread",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.152540999999474
+          "ms": 39.372667000003275
         },
         {
           "sample": 0,
           "scenario": "inkloss",
           "pass": true,
           "wrongDecode": false,
-          "ms": 21.529249999999593
+          "ms": 77.7066249999989
         },
         {
           "sample": 1,
           "scenario": "combined",
           "pass": true,
           "wrongDecode": false,
-          "ms": 72.30175000000236
+          "ms": 284.9705000000031
         },
         {
           "sample": 1,
           "scenario": "offset",
           "pass": true,
           "wrongDecode": false,
-          "ms": 26.09320900000239
+          "ms": 1733.9123749999999
         },
         {
           "sample": 1,
           "scenario": "tilted",
           "pass": true,
           "wrongDecode": false,
-          "ms": 19.739708000000974
+          "ms": 1806.102457999994
         },
         {
           "sample": 1,
           "scenario": "shadow",
           "pass": true,
           "wrongDecode": false,
-          "ms": 19.33929200000057
+          "ms": 1247.7761249999967
         },
         {
           "sample": 1,
           "scenario": "moire",
           "pass": true,
           "wrongDecode": false,
-          "ms": 19.823542000001908
+          "ms": 1465.4001250000001
         },
         {
           "sample": 1,
           "scenario": "medium",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.22137500000099
+          "ms": 1189.8868749999965
         },
         {
           "sample": 1,
           "scenario": "small",
           "pass": true,
           "wrongDecode": false,
-          "ms": 21.21099999999933
+          "ms": 96.10775000000285
         },
         {
           "sample": 1,
           "scenario": "inkspread",
           "pass": true,
           "wrongDecode": false,
-          "ms": 21.559832999999344
+          "ms": 41.85437500000262
         },
         {
           "sample": 1,
           "scenario": "inkloss",
           "pass": true,
           "wrongDecode": false,
-          "ms": 21.825207999998383
+          "ms": 118.6160830000008
         },
         {
           "sample": 2,
           "scenario": "combined",
           "pass": true,
           "wrongDecode": false,
-          "ms": 43.69233399999939
+          "ms": 110.80233299999963
         },
         {
           "sample": 2,
           "scenario": "offset",
           "pass": true,
           "wrongDecode": false,
-          "ms": 20.177915999996912
+          "ms": 861.7374170000039
         },
         {
           "sample": 2,
           "scenario": "tilted",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.583332999998674
+          "ms": 1241.5270420000015
         },
         {
           "sample": 2,
           "scenario": "shadow",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.31879200000185
+          "ms": 731.9128750000018
         },
         {
           "sample": 2,
           "scenario": "moire",
           "pass": true,
           "wrongDecode": false,
-          "ms": 22.51179200000115
+          "ms": 1111.8819999999978
         },
         {
           "sample": 2,
           "scenario": "medium",
           "pass": true,
           "wrongDecode": false,
-          "ms": 21.545624999998836
+          "ms": 178.3528340000048
         },
         {
           "sample": 2,
           "scenario": "small",
           "pass": true,
           "wrongDecode": false,
-          "ms": 21.799458999998024
+          "ms": 84.1270829999994
         },
         {
           "sample": 2,
           "scenario": "inkspread",
           "pass": true,
           "wrongDecode": false,
-          "ms": 21.67566699999952
+          "ms": 290.15400000000227
         },
         {
           "sample": 2,
           "scenario": "inkloss",
           "pass": true,
           "wrongDecode": false,
-          "ms": 21.16166699999667
+          "ms": 105.10470799999894
         }
       ]
     }
